@@ -1,0 +1,9 @@
+# Core libraries
+pandas
+gspread
+python-dotenv
+groq
+
+# Testing
+pytest
+pytest-cov
